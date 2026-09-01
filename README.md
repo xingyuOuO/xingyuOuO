@@ -5,8 +5,8 @@
 喜歡從0-1將點子實體化，平時也專注於資料分析與量化策略。🚀
 
 ### 🛠️ 技術棧與工具 (Tech Stack)
-- **程式語言:** C, Python
-- **硬體與開發板:** ESP32-S3, Arduino, Grove Vision AI V2
+- **程式語言:** C, C++, Python
+- **硬體與開發板:** NodeMCU32s, ESP32-S3, Arduino, Grove Vision AI V2
 - **AI 與數據分析:** 邊緣運算模型訓練 (Roboflow), 網路爬蟲, 加密貨幣市場數據分析 (CVD, OI)
 
 ---
